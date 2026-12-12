@@ -1,4 +1,4 @@
-# 田野手账 · Field Notes
+# chelsea的作品集
 
 ## 在 VS Code 中运行
 1. 解压 ZIP，在 VS Code 中选择 File → Open Folder（打开文件夹），选择 Field-Notes-VSCode。
