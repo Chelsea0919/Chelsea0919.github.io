@@ -774,7 +774,7 @@
         const article = projectArticles.find(item => item.dataset.project === slug);
         const cleanTitle = projectTitles[slug];
         detailName.textContent = cleanTitle;
-        document.title = `${cleanTitle} — 唐倩茜 Tang Qianqian`;
+        document.title = `${cleanTitle} — chelsea的作品集`;
         const editorPage = document.getElementById('editorPage');
         if (editorPage) editorPage.value = `detail:${slug}`;
         projectView.scrollTop = 0;
@@ -786,7 +786,7 @@
         closeLightbox(false);
         projectView.hidden = true;
         home.hidden = false;
-        document.title = '唐倩茜 Tang Qianqian — 田野手账 Field Notes';
+        document.title = 'chelsea的作品集';
         const editorPage = document.getElementById('editorPage');
         if (editorPage) editorPage.value = `spread:${spreads[currentSpread].dataset.spread}`;
       }
