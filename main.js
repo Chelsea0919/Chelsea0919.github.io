@@ -2131,8 +2131,8 @@
           editing = value;
           document.body.classList.toggle('is-editing', value);
           bar.hidden = !value;
-          toggle.setAttribute('aria-pressed', String(value));
-          toggle.textContent = value ? '退出 Exit' : '编辑 Edit';
+          toggle?.setAttribute('aria-pressed', String(value));
+          if (toggle) toggle.textContent = value ? '退出 Exit' : '编辑 Edit';
           textElements.forEach(el => {
             if (value) { el.contentEditable = 'true'; el.spellcheck = true; el.tabIndex = 0; }
             else { el.removeAttribute('contenteditable'); el.removeAttribute('tabindex'); }
@@ -2146,7 +2146,7 @@
             pageSelect.value = currentProject ? `detail:${currentProject}` : `spread:${spreads[currentSpread].dataset.spread}`;
           }
         }
-        toggle.addEventListener('click', () => setEditing(!editing));
+        toggle?.addEventListener('click', () => setEditing(!editing));
         document.getElementById('editorDone').addEventListener('click', () => setEditing(false));
 
         textElements.forEach(el => {
